@@ -1,10 +1,10 @@
-![sharaku_header](https://github.com/makomori/Sharaku/blob/master/sharaku_header.png)
+![streamline_header](https://github.com/makomori/streamline/blob/master/streamline_header.png)
 
-# Sharaku
+# streamline
 
-[![Version](https://img.shields.io/cocoapods/v/Sharaku.svg?style=flat)](http://cocoapods.org/pods/Sharaku)
-[![License](https://img.shields.io/cocoapods/l/Sharaku.svg?style=flat)](http://cocoapods.org/pods/Sharaku)
-[![Platform](https://img.shields.io/cocoapods/p/Sharaku.svg?style=flat)](http://cocoapods.org/pods/Sharaku)
+[![Version](https://img.shields.io/cocoapods/v/streamline.svg?style=flat)](http://cocoapods.org/pods/streamline)
+[![License](https://img.shields.io/cocoapods/l/streamline.svg?style=flat)](http://cocoapods.org/pods/streamline)
+[![Platform](https://img.shields.io/cocoapods/p/streamline.svg?style=flat)](http://cocoapods.org/pods/streamline)
 
 ## Usage
 ### How to present SHViewController
@@ -33,7 +33,7 @@ extension ViewController: SHViewControllerDelegate {
 To run the example project, clone the repo, and run `pod install` from the Example directory first.
 
 ## Demo video
-![Sharaku animation](https://github.com/makomori/Sharaku/blob/master/sharaku_animation.gif)
+![streamline animation](https://github.com/makomori/streamline/blob/master/streamline_animation.gif)
 
 ## Requirements
 - Swift3
@@ -41,14 +41,14 @@ To run the example project, clone the repo, and run `pod install` from the Examp
 
 ## Installation
 
-Sharaku is available through [CocoaPods](http://cocoapods.org). To install
+streamline is available through [CocoaPods](http://cocoapods.org). To install
 it, simply add the following line to your Podfile:
 
 ```ruby
-pod "Sharaku"
+pod "streamline"
 ```
 ### Install manually
-It requires a few things. Please follow the [steps](https://github.com/makomori/Sharaku/wiki/manual_install).
+It requires a few things. Please follow the [steps](https://github.com/makomori/streamline/wiki/manual_install).
 
 
 ## Author
@@ -57,4 +57,4 @@ makomori, makomori26@gmail.com
 
 ## License
 
-Sharaku is available under the MIT license. See the LICENSE file for more info.
+streamline is available under the MIT license. See the LICENSE file for more info.
